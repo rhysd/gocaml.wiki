@@ -1,3 +1,5 @@
+## Should try
+
 - Debug flag for compiler
   - Dump log with logger
 - Unified and better error handling
